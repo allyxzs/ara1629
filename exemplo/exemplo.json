@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "name": "Basil",
+      "group": "herb",
+      "height_cm": 18,
+      "light_hours": 6,
+      "water_ml": 120,
+      "days": 14
+    },
+    {
+      "name": "Tomato",
+      "group": "vegetable",
+      "height_cm": 32,
+      "light_hours": 8,
+      "water_ml": 250,
+      "days": 21
+    },
+    {
+      "name": "Lettuce",
+      "group": "vegetable",
+      "height_cm": 12,
+      "light_hours": 5,
+      "water_ml": 90,
+      "days": 10
+    },
+    {
+      "name": "Sunflower",
+      "group": "flower",
+      "height_cm": 45,
+      "light_hours": 9,
+      "water_ml": 300,
+      "days": 18
+    },
+    {
+      "name": "Mint",
+      "group": "herb",
+      "height_cm": 15,
+      "light_hours": 4,
+      "water_ml": 100,
+      "days": 12
+    }
+  ]
+}
